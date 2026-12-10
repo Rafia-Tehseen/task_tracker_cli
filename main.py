@@ -31,7 +31,7 @@ opt = input(
     "4. Press 'T' to list all the tasks\n"
     "5. Press 'SD' to list all the Done tasks\n"
     "6. Press 'SP' to list all In progress tasks\n"
-    "7. Press 'SN' to list all In progress tasks\n"
+    "7. Press 'SN' to list all Not done tasks\n"
 
 )
 
